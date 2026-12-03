@@ -1,0 +1,207 @@
+.bd-admin .bd-brand {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+	background: #01244a;
+	color: #f6f9fa;
+	padding: 22px 26px;
+	border-radius: 8px;
+	border-bottom: 3px solid #08baec;
+	margin: 18px 0;
+}
+
+.bd-admin .bd-brand h1 {
+	color: #f6f9fa;
+	font-size: 24px;
+	line-height: 1.3;
+	padding: 0;
+}
+
+.bd-admin .bd-brand-name {
+	color: #08baec;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 2px;
+}
+
+.bd-admin .bd-brand>.dashicons {
+	font-size: 38px;
+	width: 48px;
+	height: 48px;
+	line-height: 48px;
+	text-align: center;
+	background: #000b21;
+	border-radius: 8px;
+	color: #08baec;
+}
+
+.bd-admin .bd-version {
+	margin-inline-start: auto;
+	font-size: 12px;
+}
+
+.bd-admin .bd-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	border-bottom: 1px solid #cbd5e1;
+	margin: 16px 0;
+}
+
+.bd-admin .bd-tab {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 13px 18px;
+	background: #fff;
+	border: 0;
+	border-bottom: 3px solid transparent;
+	color: #01244a;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.bd-admin .bd-tab[aria-pressed=true] {
+	border-bottom-color: #f44606;
+	background: #eaf5fb;
+}
+
+.bd-admin .bd-tab:focus-visible {
+	outline: 2px solid #026baa;
+	outline-offset: -3px;
+}
+
+.bd-admin .bd-panel {
+	background: #fff;
+	border: 1px solid #d5dde5;
+	border-radius: 8px;
+	padding: 22px;
+	margin-bottom: 14px;
+}
+
+.bd-admin .bd-panel[hidden] {
+	display: none;
+}
+
+.bd-admin .bd-panel>h2 {
+	margin: 0 0 20px;
+	color: #01244a;
+	font-size: 19px;
+}
+
+.bd-admin .bd-grid {
+	grid-template-columns: repeat(auto-fit,minmax(min(220px,100%),1fr));
+	gap: 18px;
+}
+
+.bd-admin .bd-field {
+	font-weight: 500;
+	color: #24384b;
+}
+
+.bd-admin .bd-card {
+	background: #f6f9fa;
+	border-color: #d5dde5;
+}
+
+.bd-admin .bd-card .bd-card {
+	background: #fff;
+}
+
+.bd-admin .bd-card>summary {
+	color: #01244a;
+	padding: 4px;
+}
+
+.bd-admin .bd-save {
+	position: sticky;
+	bottom: 0;
+	background: #f6f9fa;
+	border-top: 1px solid #cbd5e1;
+	padding: 10px 16px;
+	z-index: 2;
+}
+
+.bd-admin .bd-save .submit {
+	margin: 0;
+	padding: 0;
+}
+
+.bd-admin .bd-save .button-primary {
+	background: #026baa;
+	border-color: #026baa;
+	padding: 3px 18px;
+}
+
+.bd-admin .bd-save .button-primary:hover {
+	background: #01244a;
+}
+
+.bd-admin .bd-field input[type=color] {
+	padding: 2px;
+	height: 38px;
+}
+
+.bd-admin .bd-panel code {
+	display: inline-block;
+	padding: 10px;
+}
+
+.bd-admin .bd-card output {
+	margin: 0 8px;
+	font-weight: 600;
+}
+
+@media (max-width:600px) {
+	.bd-admin .bd-brand {
+		padding: 14px;
+		gap: 10px;
+	}
+
+	.bd-admin .bd-brand h1 {
+		font-size: 18px;
+	}
+
+	.bd-admin .bd-tab {
+		padding: 10px;
+	}
+
+	.bd-admin .bd-panel {
+		padding: 14px;
+	}
+
+	.bd-admin .bd-version {
+		display: none;
+	}
+
+}
+
+.bd-admin .bd-shortcode {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.bd-admin .bd-shortcode [role=status] {
+	font-size: 12px;
+}
+
+
+/* Semantic colours for the administration interface. */
+.bd-admin {
+	--bd-input-surface: #eaf3f9;
+	--bd-input-border: #026baa;
+	--bd-pricing-surface: #fcf0e9;
+	--bd-pricing-border: #f44606;
+}
+
+#bytaria-dpqc-editor .bd-card.bd-input-card {
+	background: var(--bd-input-surface);
+	border-inline-start: 4px solid var(--bd-input-border);
+}
+
+#bytaria-dpqc-editor .bd-card.bd-pricing-card {
+	background: var(--bd-pricing-surface);
+	border-inline-start: 4px solid var(--bd-pricing-border);
+}

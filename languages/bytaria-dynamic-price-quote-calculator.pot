@@ -1,0 +1,847 @@
+# Translations template for Bytaria Dynamic Price & Quote Calculator.
+# Copyright (C) 2026 Bytaria
+# This file is distributed under the same license as the Bytaria Dynamic
+# Price & Quote Calculator project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bytaria Dynamic Price & Quote Calculator 1.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bytaria-"
+"dynamic-price-quote-calculator/\n"
+"POT-Creation-Date: 2026-11-20 18:54+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: assets/admin.js:108
+msgid "Shortcode copied."
+msgstr ""
+
+#: assets/admin.js:116
+msgid "Copy the selected shortcode manually."
+msgstr ""
+
+#: assets/admin.js:136
+msgid "Calculator sections"
+msgstr ""
+
+#: assets/admin.js:139
+msgid "General"
+msgstr ""
+
+#: assets/admin.js:139
+msgid "Services"
+msgstr ""
+
+#: assets/admin.js:139
+msgid "Layout"
+msgstr ""
+
+#: assets/admin.js:139
+msgid "Appearance"
+msgstr ""
+
+#: assets/admin.js:139
+msgid "Help"
+msgstr ""
+
+#: assets/admin.js:166
+msgid "Currency symbol"
+msgstr ""
+
+#: assets/admin.js:167
+msgid "Tax mode"
+msgstr ""
+
+#: assets/admin.js:167 assets/admin.js:232
+msgid "None"
+msgstr ""
+
+#: assets/admin.js:167
+msgid "Add tax"
+msgstr ""
+
+#: assets/admin.js:167
+msgid "Tax included"
+msgstr ""
+
+#: assets/admin.js:168
+msgid "Tax name"
+msgstr ""
+
+#: assets/admin.js:169
+msgid "Tax rate (%)"
+msgstr ""
+
+#: assets/admin.js:170
+msgid "Customer price display"
+msgstr ""
+
+#: assets/admin.js:170
+msgid "Excluding tax"
+msgstr ""
+
+#: assets/admin.js:170
+msgid "Including tax"
+msgstr ""
+
+#: assets/admin.js:170
+msgid "Show both"
+msgstr ""
+
+#: assets/admin.js:171
+msgid "Enable minimum charge"
+msgstr ""
+
+#: assets/admin.js:172
+msgid "Minimum charge name"
+msgstr ""
+
+#: assets/admin.js:173
+msgid "Minimum estimate amount"
+msgstr ""
+
+#: assets/admin.js:175
+msgid "Service presentation"
+msgstr ""
+
+#: assets/admin.js:175
+msgid "Stacked"
+msgstr ""
+
+#: assets/admin.js:175
+msgid "Grid"
+msgstr ""
+
+#: assets/admin.js:175 assets/admin.js:225
+msgid "Dropdown"
+msgstr ""
+
+#: assets/admin.js:176
+msgid "Desktop columns"
+msgstr ""
+
+#: assets/admin.js:177
+msgid "Tablet columns"
+msgstr ""
+
+#: assets/admin.js:178
+msgid "Equal-height cards"
+msgstr ""
+
+#: assets/admin.js:179
+msgid "Align action buttons to bottom"
+msgstr ""
+
+#: assets/admin.js:180 assets/front.js:261
+msgid "Additional services"
+msgstr ""
+
+#: assets/admin.js:180
+msgid "Always visible"
+msgstr ""
+
+#: assets/admin.js:180
+msgid "Collapsible section"
+msgstr ""
+
+#: assets/admin.js:181
+msgid "Calculator density"
+msgstr ""
+
+#: assets/admin.js:181
+msgid "Comfortable"
+msgstr ""
+
+#: assets/admin.js:181
+msgid "Compact"
+msgstr ""
+
+#: assets/admin.js:182
+msgid "Maximum width (px)"
+msgstr ""
+
+#: assets/admin.js:184
+msgid "Accent colour (HEX)"
+msgstr ""
+
+#: assets/admin.js:189
+msgid "Choose accent colour"
+msgstr ""
+
+#: assets/admin.js:202
+msgid "Estimate heading"
+msgstr ""
+
+#: assets/admin.js:203
+msgid "Add to estimate label"
+msgstr ""
+
+#: assets/admin.js:204
+msgid "Clear label"
+msgstr ""
+
+#: assets/admin.js:206
+msgid "Service"
+msgstr ""
+
+#: assets/admin.js:207
+msgid "Service name"
+msgstr ""
+
+#: assets/admin.js:208
+msgid "Service description"
+msgstr ""
+
+#: assets/admin.js:209
+msgid "Show pricing breakdown"
+msgstr ""
+
+#: assets/admin.js:212
+msgid "Calculated measurement"
+msgstr ""
+
+#: assets/admin.js:213
+msgid "Measurement label"
+msgstr ""
+
+#: assets/admin.js:214
+msgid "Measurement formula"
+msgstr ""
+
+#: assets/admin.js:215 assets/admin.js:231
+msgid "Display unit"
+msgstr ""
+
+#: assets/admin.js:216
+msgid "Show measurement"
+msgstr ""
+
+#: assets/admin.js:217
+msgid "Remove measurement"
+msgstr ""
+
+#: assets/admin.js:219
+msgid "Add calculated measurement"
+msgstr ""
+
+#: assets/admin.js:221
+msgid "Field"
+msgstr ""
+
+#: assets/admin.js:223
+msgid "Field ID"
+msgstr ""
+
+#: assets/admin.js:224
+msgid "Label"
+msgstr ""
+
+#: assets/admin.js:225
+msgid "Field type"
+msgstr ""
+
+#: assets/admin.js:225
+msgid "Number"
+msgstr ""
+
+#: assets/admin.js:225 assets/front.js:78
+msgid "Quantity"
+msgstr ""
+
+#: assets/admin.js:225
+msgid "Radio"
+msgstr ""
+
+#: assets/admin.js:225
+msgid "Checkbox"
+msgstr ""
+
+#: assets/admin.js:225
+msgid "Text"
+msgstr ""
+
+#: assets/admin.js:226
+msgid "Required"
+msgstr ""
+
+#: assets/admin.js:227
+msgid "Help text"
+msgstr ""
+
+#: assets/admin.js:228
+msgid "Default value"
+msgstr ""
+
+#: assets/admin.js:231
+msgid "Minimum"
+msgstr ""
+
+#: assets/admin.js:231
+msgid "Maximum"
+msgstr ""
+
+#: assets/admin.js:231
+msgid "Step"
+msgstr ""
+
+#: assets/admin.js:233
+msgid "Input unit"
+msgstr ""
+
+#: assets/admin.js:234
+msgid "Pricing unit"
+msgstr ""
+
+#: assets/admin.js:235
+msgid ""
+"Display unit labels the input. Input unit is entered by the customer; "
+"pricing unit is used in calculations."
+msgstr ""
+
+#: assets/admin.js:240
+msgid "Option label"
+msgstr ""
+
+#: assets/admin.js:241
+msgid "Numeric value"
+msgstr ""
+
+#: assets/admin.js:242
+msgid "Remove option"
+msgstr ""
+
+#: assets/admin.js:244
+msgid "Add option"
+msgstr ""
+
+#: assets/admin.js:246
+msgid "Remove field"
+msgstr ""
+
+#: assets/admin.js:248
+msgid "Add field"
+msgstr ""
+
+#: assets/admin.js:255 assets/front.js:23
+msgid "Pricing rule"
+msgstr ""
+
+#: assets/admin.js:257
+msgid "Rule name"
+msgstr ""
+
+#: assets/admin.js:258
+msgid "Show rule in breakdown"
+msgstr ""
+
+#: assets/admin.js:259
+msgid "Customer-facing description"
+msgstr ""
+
+#: assets/admin.js:260
+msgid "Rule type"
+msgstr ""
+
+#: assets/admin.js:260
+msgid "Fixed amount"
+msgstr ""
+
+#: assets/admin.js:260
+msgid "Field × rate"
+msgstr ""
+
+#: assets/admin.js:260 assets/admin.js:263
+msgid "Formula"
+msgstr ""
+
+#: assets/admin.js:262
+msgid "Enable formula"
+msgstr ""
+
+#: assets/admin.js:265
+msgid "Preview field values in pricing units"
+msgstr ""
+
+#: assets/admin.js:283
+msgid "Test formula"
+msgstr ""
+
+#: assets/admin.js:296
+msgid "Division by zero."
+msgstr ""
+
+#: assets/admin.js:296
+msgid "Unknown field or invalid field value."
+msgstr ""
+
+#: assets/admin.js:296
+msgid "Unbalanced parentheses."
+msgstr ""
+
+#: assets/admin.js:296
+msgid "Enter valid preview values."
+msgstr ""
+
+#: assets/admin.js:296
+msgid "Formula is too long."
+msgstr ""
+
+#: assets/admin.js:296
+msgid "Invalid formula. Use bracketed field IDs and arithmetic operators."
+msgstr ""
+
+#: assets/admin.js:303
+msgid "Amount / rate"
+msgstr ""
+
+#: assets/admin.js:305
+msgid "Source field"
+msgstr ""
+
+#: assets/admin.js:305
+msgid "Select field"
+msgstr ""
+
+#: assets/admin.js:307
+msgid "Remove rule"
+msgstr ""
+
+#: assets/admin.js:309
+msgid "Add pricing rule"
+msgstr ""
+
+#: assets/admin.js:310
+msgid "Remove service"
+msgstr ""
+
+#: assets/admin.js:311
+msgid "Remove this service?"
+msgstr ""
+
+#: assets/admin.js:315
+msgid "Add service"
+msgstr ""
+
+#: assets/admin.js:316
+msgid ""
+"Configure your services, save the calculator, and place this shortcode on"
+" a page."
+msgstr ""
+
+#: assets/admin.js:316
+msgid "Verify your prices against your business rules before publishing."
+msgstr ""
+
+#: assets/admin.js:317
+msgid ""
+"Pricing calculations run in the browser. Hidden breakdown components are "
+"not confidential. Do not enter confidential pricing information."
+msgstr ""
+
+#: assets/admin.js:318
+msgid "Formula syntax"
+msgstr ""
+
+#: assets/admin.js:318
+msgid ""
+"Use field IDs in square brackets, arithmetic operators and parentheses. "
+"Pricing formulas return an amount; calculated measurements display "
+"information without changing the price."
+msgstr ""
+
+#: assets/admin.js:318
+msgid "Use the formula preview to test values in pricing units before saving."
+msgstr ""
+
+#: assets/admin.js:319
+msgid "Open the support forum"
+msgstr ""
+
+#: assets/admin.js:321
+msgid "Report a bug"
+msgstr ""
+
+#: assets/admin.js:321
+msgid ""
+"Report reproducible issues in the WordPress support forum. Include the "
+"plugin version, steps to reproduce and expected behaviour. Do not share "
+"passwords or private customer data."
+msgstr ""
+
+#: assets/admin.js:338
+msgid "Field IDs must be unique and valid."
+msgstr ""
+
+#: assets/admin.js:343
+msgid "Choose compatible units."
+msgstr ""
+
+#: assets/admin.js:346
+msgid "Use one quantity field per service."
+msgstr ""
+
+#. translators: %s: Name of the configured rule or measurement.
+#: assets/admin.js:353
+#, python-format
+msgid "Invalid measurement formula: %s"
+msgstr ""
+
+#. translators: %s: Name of the configured rule or measurement.
+#: assets/admin.js:363
+#, python-format
+msgid ""
+"Invalid pricing formula. Use bracketed field IDs, for example [width] * "
+"[height]: %s"
+msgstr ""
+
+#: assets/admin.js:367
+msgid "Select a numeric source field."
+msgstr ""
+
+#: assets/front.js:21
+msgid "Price breakdown"
+msgstr ""
+
+#: assets/front.js:30
+msgid "Total includes additional pricing components."
+msgstr ""
+
+#: assets/front.js:53
+msgid "Select service"
+msgstr ""
+
+#: assets/front.js:58
+msgid "Your estimate"
+msgstr ""
+
+#: assets/front.js:79
+msgid "Remove"
+msgstr ""
+
+#: assets/front.js:97
+msgid "Tax"
+msgstr ""
+
+#: assets/front.js:97
+msgid "Minimum adjustment"
+msgstr ""
+
+#: assets/front.js:97
+msgid "Subtotal"
+msgstr ""
+
+#: assets/front.js:97
+msgid "Net"
+msgstr ""
+
+#: assets/front.js:97
+msgid "Total"
+msgstr ""
+
+#: assets/front.js:133
+msgid "Select"
+msgstr ""
+
+#: assets/front.js:185
+msgid "Complete valid field values."
+msgstr ""
+
+#: assets/front.js:195
+msgid "Check inputs or pricing configuration."
+msgstr ""
+
+#: assets/front.js:199
+msgid "Add to estimate"
+msgstr ""
+
+#: assets/front.js:226
+msgid "Clear"
+msgstr ""
+
+#: class-bytaria-dpqc.php:38
+msgid "Price Calculator"
+msgstr ""
+
+#: class-bytaria-dpqc.php:93
+msgid "Dynamic Price & Quote Calculator"
+msgstr ""
+
+#: class-bytaria-dpqc.php:100
+msgid "Calculator saved."
+msgstr ""
+
+#: class-bytaria-dpqc.php:103
+msgid "Shortcode"
+msgstr ""
+
+#: class-bytaria-dpqc.php:103
+msgid "Copy shortcode"
+msgstr ""
+
+#: class-bytaria-dpqc.php:111
+msgid "Save calculator"
+msgstr ""
+
+#: class-bytaria-dpqc.php:438
+msgid "Permission denied."
+msgstr ""
+
+#: class-bytaria-dpqc.php:449
+msgid "Invalid calculator configuration. Return to the editor to correct it."
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:37
+msgid "None / Custom"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:44
+msgid "Length"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:51
+msgid "Area"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:58
+msgid "Volume"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:65
+msgid "Mass / Weight"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:72
+msgid "Time"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:79
+msgid "Temperature"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:102
+msgid "Millimetre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:110
+msgid "Centimetre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:118
+msgid "Metre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:126
+msgid "Kilometre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:134
+msgid "Inch"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:142
+msgid "Foot"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:150
+msgid "Yard"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:158
+msgid "Mile"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:170
+msgid "Square millimetre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:178
+msgid "Square centimetre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:186
+msgid "Square metre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:194
+msgid "Square kilometre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:202
+msgid "Hectare"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:210
+msgid "Square inch"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:218
+msgid "Square foot"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:226
+msgid "Square yard"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:234
+msgid "Acre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:242
+msgid "Square mile"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:254
+msgid "Millilitre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:262
+msgid "Centilitre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:270
+msgid "Decilitre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:278
+msgid "Litre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:286
+msgid "Cubic centimetre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:294
+msgid "Cubic metre"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:302
+msgid "Cubic inch"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:310
+msgid "Cubic foot"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:318
+msgid "Cubic yard"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:329
+msgid "US fluid ounce"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:337
+msgid "US cup"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:345
+msgid "US pint"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:353
+msgid "US quart"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:361
+msgid "US gallon"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:372
+msgid "Imperial fluid ounce"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:380
+msgid "Imperial pint"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:388
+msgid "Imperial quart"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:396
+msgid "Imperial gallon"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:408
+msgid "Milligram"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:416
+msgid "Gram"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:424
+msgid "Kilogram"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:432
+msgid "Metric tonne"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:440
+msgid "Ounce"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:448
+msgid "Pound"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:456
+msgid "Stone"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:464
+msgid "US short ton"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:472
+msgid "Imperial long ton"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:484
+msgid "Second"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:492
+msgid "Minute"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:500
+msgid "Hour"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:508
+msgid "Day"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:516
+msgid "Week"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:531
+msgid "Celsius"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:538
+msgid "Fahrenheit"
+msgstr ""
+
+#: class-bytaria-dpqc-units.php:545
+msgid "Kelvin"
+msgstr ""
+
+#: assets/front.js:66
+msgid "Added to estimate"
+msgstr ""
+
+#: assets/front.js:217
+msgid "Added"
+msgstr ""
+

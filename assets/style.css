@@ -1,0 +1,360 @@
+.bytaria-dpqc,#bytaria-dpqc-editor {
+	--bd-accent: #026baa;
+	box-sizing: border-box;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-card,:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-basket {
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	padding: 16px;
+	margin: 12px 0;
+	background: #fff;
+	color: #172b43;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-card summary {
+	font-weight: 600;
+	cursor: pointer;
+	margin-bottom: 12px;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit,minmax(min(180px,100%),1fr));
+	gap: 12px;
+	margin: 10px 0;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-field {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	min-width: 0;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-field input:not([type=checkbox]):not([type=radio]),:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-field select {
+	width: 100%;
+	box-sizing: border-box;
+	min-height: 36px;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-field input[type=checkbox],:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-field input[type=radio] {
+	margin-inline-end: 6px;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-button {
+	background: var(--bd-accent);
+	color: white;
+	border: 0;
+	border-radius: 5px;
+	padding: 9px 15px;
+	cursor: pointer;
+	margin: 5px;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-line {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	justify-content: space-between;
+	border-bottom: 1px solid #e5e7eb;
+	padding: 8px 0;
+	flex-wrap: wrap;
+}
+
+.bytaria-dpqc output {
+	font-weight: 700;
+	font-size: 1.3em;
+	margin-inline-end: 12px;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-compact .bd-card {
+	padding: 8px 12px;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-compact .bd-card h3 {
+	margin: 4px 0;
+}
+
+#bytaria-dpqc-editor .button {
+	margin: 5px;
+}
+
+:is(.bytaria-dpqc,#bytaria-dpqc-editor) .bd-field small {
+	color: #526070;
+}
+
+.bytaria-dpqc {
+	margin-inline: auto;
+}
+
+.bytaria-dpqc .bd-primary {
+	display: grid;
+	grid-template-columns: minmax(0,1fr);
+	gap: 12px;
+	align-items: start;
+}
+
+.bytaria-dpqc .bd-primary>.bd-card {
+	margin: 0;
+	min-width: 0;
+}
+
+.bytaria-dpqc .bd-card[hidden] {
+	display: none !important;
+}
+
+.bytaria-dpqc .bd-extra {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	flex-wrap: wrap;
+	padding: 8px 12px;
+}
+
+.bytaria-dpqc .bd-extra .bd-grid {
+	display: none;
+}
+
+.bytaria-dpqc .bd-extra h3 {
+	margin: 0;
+}
+
+.bytaria-dpqc .bd-extra form {
+	margin: 0;
+}
+
+.bytaria-dpqc .bd-actions {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 5px;
+}
+
+.bytaria-dpqc.bd-density-compact .bd-card {
+	padding: 8px;
+}
+
+.bytaria-dpqc.bd-density-compact .bd-grid {
+	gap: 6px;
+}
+
+.bytaria-dpqc.bd-density-compact .bd-button {
+	padding: 6px 10px;
+}
+
+@media (min-width:601px) {
+	.bytaria-dpqc.bd-layout-grid .bd-primary {
+		grid-template-columns: repeat(var(--bd-tablet,2),minmax(0,1fr));
+	}
+
+	.bytaria-dpqc.bd-equal .bd-primary {
+		align-items: stretch;
+	}
+
+	.bytaria-dpqc.bd-align .bd-primary>.bd-card {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.bytaria-dpqc.bd-align .bd-primary>.bd-card form {
+		display: flex;
+		flex-direction: column;
+		flex: 1;
+	}
+
+	.bytaria-dpqc.bd-align .bd-primary .bd-actions {
+		margin-top: auto;
+	}
+
+}
+
+@media (min-width:1200px) {
+	.bytaria-dpqc.bd-layout-grid .bd-primary {
+		grid-template-columns: repeat(var(--bd-desktop,2),minmax(0,1fr));
+	}
+
+}
+
+.bytaria-dpqc .bd-breakdown:empty,.bytaria-dpqc [role=status]:empty {
+	display: none;
+}
+
+.bytaria-dpqc .bd-breakdown {
+	border-top: 1px solid #e5e7eb;
+	margin: 10px 0;
+	padding-top: 8px;
+	font-size: .9em;
+}
+
+.bytaria-dpqc .bd-breakdown h4 {
+	font-size: 1em;
+	margin: 6px 0;
+}
+
+.bytaria-dpqc .bd-detail-line {
+	display: flex;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 4px 0;
+}
+
+.bytaria-dpqc .bd-detail-line strong {
+	white-space: nowrap;
+}
+
+.bytaria-dpqc small {
+	display: block;
+}
+
+.bytaria-dpqc .bd-actions output {
+	flex-basis: 100%;
+	margin: 0;
+}
+
+.bytaria-dpqc .bd-actions .bd-button {
+	margin: 0;
+}
+
+.bytaria-dpqc .bd-secondary {
+	background: transparent;
+	color: var(--bd-accent);
+	border: 1px solid var(--bd-accent);
+}
+
+.bytaria-dpqc .bd-extra h3 {
+	font-weight: 600;
+}
+
+.bytaria-dpqc .bd-extra p {
+	margin: 0;
+}
+
+.bytaria-dpqc .bd-extra .bd-actions output {
+	flex-basis: auto;
+}
+
+.bytaria-dpqc .bd-extra .bd-breakdown {
+	min-width: 150px;
+}
+
+.bytaria-dpqc .bd-estimate-entry {
+	padding: 8px 0 12px;
+	border-bottom: 1px solid #cbd5e1;
+}
+
+.bytaria-dpqc .bd-estimate-entry>.bd-line {
+	border: 0;
+}
+
+.bytaria-dpqc .bd-estimate-entry .bd-breakdown {
+	margin: 4px 0 0;
+}
+
+.bytaria-dpqc .bd-total {
+	font-size: 1.15em;
+	font-weight: 700;
+	border-top: 2px solid #cbd5e1;
+}
+
+.bytaria-dpqc .bd-extra form {
+	min-width: 0;
+}
+
+.bytaria-dpqc .bd-extra .bd-actions {
+	justify-content: flex-end;
+}
+
+.bytaria-dpqc .bd-extra .bd-actions output {
+	white-space: nowrap;
+}
+
+.bytaria-dpqc .bd-extra [role=status]:empty {
+	display: none;
+}
+
+/* Estimate rows: stable columns independent of service label length. */
+.bytaria-dpqc .bd-estimate-entry>.bd-entry-header {
+	display: grid;
+	grid-template-columns: minmax(0,1fr) minmax(0,7em) minmax(0,6em);
+	gap: 8px;
+	align-items: start;
+}
+
+.bytaria-dpqc .bd-entry-label {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.bytaria-dpqc .bd-entry-price {
+	text-align: end;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}
+
+.bytaria-dpqc .bd-entry-header>.bd-button {
+	margin: 0;
+	justify-self: stretch;
+	overflow-wrap: anywhere;
+}
+
+.bytaria-dpqc .bd-basket {
+	container-type: inline-size;
+}
+
+.bytaria-dpqc .bd-detail-line>span {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+@container (max-width:360px) {
+	.bytaria-dpqc .bd-estimate-entry>.bd-entry-header {
+		grid-template-columns: minmax(0,1fr) auto;
+	}
+
+	.bytaria-dpqc .bd-entry-label {
+		grid-column: 1/-1;
+	}
+
+	.bytaria-dpqc .bd-entry-price {
+		text-align: start;
+	}
+
+	.bytaria-dpqc .bd-entry-header>.bd-button {
+		justify-self: end;
+	}
+
+}
+
+
+/* Non-blocking confirmation, scoped to each calculator. */
+:is(.bytaria-dpqc, #bytaria-dpqc-editor) .bd-button.bd-added {
+	background: #e8f2eb;
+	color: #356749;
+	box-shadow: inset 0 0 0 1px #b8d3c0;
+}
+
+.bytaria-dpqc .bd-notification {
+	position: fixed;
+	inset-block-end: 16px;
+	inset-inline: 16px;
+	width: max-content;
+	max-width: calc(100% - 32px);
+	margin-inline: auto;
+	box-sizing: border-box;
+	z-index: 1000;
+	pointer-events: none;
+	text-align: center;
+	opacity: 0;
+}
+
+.bytaria-dpqc .bd-notification-visible {
+	background: #e8f2eb;
+	color: #356749;
+	padding: 10px 16px;
+	border: 1px solid #b8d3c0;
+	border-radius: 6px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+	opacity: 1;
+}
